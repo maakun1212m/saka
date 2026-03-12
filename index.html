@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>プレゼント企画 参加受付</title>
+    <style>
+        /* ベースのスタイル設定 */
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Segoe UI", Roboto, sans-serif;
+            background-color: #f4f6f9;
+            color: #333333;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            /* タップ時のハイライトを消す（よりアプリっぽく） */
+            -webkit-tap-highlight-color: transparent; 
+        }
+
+        /* メインコンテンツのカード型デザイン */
+        .container {
+            background-color: #ffffff;
+            width: 90%;
+            max-width: 400px;
+            padding: 40px 20px;
+            border-radius: 16px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+            text-align: center;
+            box-sizing: border-box;
+        }
+
+        /* 見出し */
+        h1 {
+            font-size: 24px;
+            color: #ff3b30; /* 目を引く赤色 */
+            margin-top: 0;
+            margin-bottom: 15px;
+            line-height: 1.4;
+        }
+
+        /* 説明文 */
+        p.description {
+            font-size: 16px;
+            margin-bottom: 30px;
+            line-height: 1.6;
+            color: #555555;
+        }
+
+        /* LINE追加ボタン（LINEのブランドカラーを使用） */
+        .btn-line {
+            display: block;
+            background-color: #06C755; 
+            color: #ffffff;
+            font-size: 18px;
+            font-weight: bold;
+            text-decoration: none;
+            padding: 16px 20px;
+            border-radius: 50px; /* 丸みのあるボタン */
+            box-shadow: 0 4px 15px rgba(6, 199, 85, 0.3);
+            transition: transform 0.1s, box-shadow 0.1s;
+        }
+
+        /* ボタンを押したときのアニメーション */
+        .btn-line:active {
+            transform: scale(0.96);
+            box-shadow: 0 2px 8px rgba(6, 199, 85, 0.2);
+            background-color: #05b04b;
+        }
+
+        /* 注意書き */
+        .note {
+            font-size: 12px;
+            color: #999999;
+            margin-top: 20px;
+            margin-bottom: 0;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>🎁 プレゼント企画 🎁<br>参加受付ページ</h1>
+        
+        <p class="description">
+            ご参加ありがとうございます！<br>
+            以下のボタンから公式LINEを追加して、<br>
+            詳細な案内を受け取ってください。
+        </p>
+
+        <a href="https://lin.ee/eolBTfQ" class="btn-line">LINEを追加して参加する</a>
+
+        <p class="note">※ボタンをタップするとLINEアプリが起動します。</p>
+    </div>
+
+</body>
+</html>
